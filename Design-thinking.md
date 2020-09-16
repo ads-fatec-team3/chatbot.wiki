@@ -16,6 +16,7 @@ Foi-se definido que o escopo do nosso projeto seria um chat inteiro entre as aut
 o projeto foi idealizado como um chatbot com níveis de usuários que teria funcionalidades como criar conversas e exibir um dashboard com com datas próximas para manter os usuários informados.
 ## Protótipos
 <link do prototipo>
+
 ## Testes
 
 Aguardando retorno do cliente
