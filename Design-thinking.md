@@ -13,8 +13,8 @@ Entao apos nossa reunião entendemos os dois problemas centrais do nosso cliente
 ## Definição
 Foi-se definido que o escopo do nosso projeto seria um chat inteiro entre as autoescolas com uma funcionalidade de dashboard que mostraria as datas próximas e teria lembretes de acordo com a proximidade das datas agendadas.
 ## Idealização
-
+o projeto foi idealizado como um chatbot com níveis de usuários que teria funcionalidades como criar conversas e exibir um dashboard com com datas próximas para manter os usuários informados.
 ## Protótipos
-
+<link do prototipo>
 ## Testes
-
+Aguardando retorno do cliente
